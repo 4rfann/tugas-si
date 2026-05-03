@@ -43,41 +43,35 @@
             
             <!-- List Tugas SI -->
             <div class="grid gap-4">
-                <!-- Item Tugas 1 -->
-                <div class="group bg-white p-5 rounded-xl border border-slate-200 hover:border-indigo-400 transition-all shadow-sm flex flex-col md:flex-row md:items-center justify-between">
-                    <div class="flex items-center space-x-4">
-                        <div class="bg-indigo-50 p-3 rounded-lg group-hover:bg-indigo-600 group-hover:text-white transition-colors">
-                            <i class="fas fa-file-alt text-xl"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-slate-800">Tugas 1 : Sistem Informasi</h4>
-                            <p class="text-sm text-slate-500">Membuat web pribadi untuk upload tugas</p>
-                        </div>
-                    </div>
-                    <div class="mt-4 md:mt-0 flex space-x-2">
-                        <a href="tugas/si-dfd-atm.pdf" class="flex items-center bg-slate-100 hover:bg-indigo-600 hover:text-white text-slate-700 px-4 py-2 rounded-lg text-sm font-medium transition">
-                            <i class="fas fa-download mr-2"></i> Download PDF
-                        </a>
-                    </div>
-                </div>
 
-                <!-- Kamu bisa copy-paste item di atas untuk menambah daftar tugas SI lainnya -->
-                <div class="group bg-white p-5 rounded-xl border border-slate-200 hover:border-indigo-400 transition-all shadow-sm flex flex-col md:flex-row md:items-center justify-between">
-                    <div class="flex items-center space-x-4">
-                        <div class="bg-indigo-50 p-3 rounded-lg group-hover:bg-indigo-600 group-hover:text-white transition-colors">
-                            <i class="fas fa-project-diagram text-xl"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-slate-800">Upload Tugas SI</h4>
-                            <p class="text-sm text-slate-500">Tempat upload file tugas Mata Kuliah SI</p>
-                        </div>
-                    </div>
-                    <div class="mt-4 md:mt-0">
-                        <a href="#" class="flex items-center bg-slate-100 hover:bg-indigo-600 hover:text-white text-slate-700 px-4 py-2 rounded-lg text-sm font-medium transition">
-                            <i class="fas fa-lock mr-2"></i> Belum Upload
-                        </a>
-                    </div>
-                </div>
+                <!-- Bagian Baru untuk Upload File -->
+<div class="group bg-white p-6 rounded-xl border border-slate-200 hover:border-indigo-400 transition-all shadow-md flex flex-col md:flex-row md:items-center justify-between">
+    <div class="flex items-center space-x-4">
+        <div class="bg-indigo-50 p-3 rounded-lg group-hover:bg-indigo-600 group-hover:text-white transition-colors">
+            <i class="fas fa-upload text-xl"></i>
+        </div>
+        <div>
+            <h4 class="font-bold text-slate-800">Kirim Tugas Baru</h4>
+            <p class="text-sm text-slate-500">Pilih file PDF atau dokumen tugas kamu</p>
+        </div>
+    </div>
+    
+    <div class="mt-4 md:mt-0">
+        <!-- Form untuk memproses file -->
+        <form action="#" method="POST" enctype="multipart/form-data" class="flex flex-col sm:flex-row items-center gap-2">
+            <input type="file" name="file_tugas" required
+                class="block w-full text-sm text-slate-500
+                file:mr-4 file:py-2 file:px-4
+                file:rounded-full file:border-0
+                file:text-sm file:font-semibold
+                file:bg-indigo-50 file:text-indigo-700
+                hover:file:bg-indigo-100 cursor-pointer">
+            <button type="submit" class="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-2 rounded-lg text-sm font-medium transition">
+                Upload
+            </button>
+        </form>
+    </div>
+</div>
             </div>
         </div>
     </section>
@@ -86,6 +80,18 @@
     <footer class="py-10 bg-slate-900 text-slate-400 text-center text-sm">
         <p>&copy; 2026 Arfan Nurabdillah. Diupdate secara berkala.</p>
     </footer>
-
+<!-- Form Upload di dalam index.html -->
+<form action="upload.php" method="POST" enctype="multipart/form-data" class="flex flex-col sm:flex-row items-center gap-2">
+    <input type="file" name="file_tugas" required
+        class="block w-full text-sm text-slate-500
+        file:mr-4 file:py-2 file:px-4
+        file:rounded-full file:border-0
+        file:text-sm file:font-semibold
+        file:bg-indigo-50 file:text-indigo-700
+        hover:file:bg-indigo-100 cursor-pointer">
+    <button type="submit" class="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-2 rounded-lg text-sm font-medium transition">
+        Upload
+    </button>
+</form>
 </body>
 </html>
